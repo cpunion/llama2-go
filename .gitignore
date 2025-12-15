@@ -1,0 +1,19 @@
+# Binary
+llama2-go
+
+# Model files
+*.bin
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.tmp.*
